@@ -1,3 +1,0 @@
-[submodule "lib/odin-imgui"]
-	path = lib/odin-imgui
-	url = git@github.com:tymbaca/odin-imgui.git
